@@ -1,5 +1,5 @@
 <svelte:head>
-	<title>KomunitasKu - Beranda</title>
+	<title>GotongHub - Beranda</title>
 </svelte:head>
 
 <!-- Hero -->

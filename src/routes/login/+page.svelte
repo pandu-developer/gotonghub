@@ -30,7 +30,7 @@
 	}
 </script>
 
-<svelte:head><title>{isRegister ? 'Daftar' : 'Login'} - KomunitasKu</title></svelte:head>
+<svelte:head><title>{isRegister ? 'Daftar' : 'Login'} - GotongHub</title></svelte:head>
 
 <div class="flex min-h-screen items-center justify-center bg-[#085041] px-4">
 	<div class="w-full max-w-md">
@@ -39,7 +39,7 @@
 				<span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#1D9E75]">
 					<span class="h-4 w-4 rounded-full bg-white"></span>
 				</span>
-				<span class="font-display text-2xl font-bold text-white">KomunitasKu</span>
+				<span class="font-display text-2xl font-bold text-white">GotongHub</span>
 			</div>
 			<p class="text-sm text-[#E1F5EE]/60">Platform komunitas digital Indonesia</p>
 		</div>
@@ -49,7 +49,7 @@
 				{isRegister ? 'Buat Akun Baru' : 'Selamat Datang'}
 			</h1>
 			<p class="mb-6 text-sm text-gray-400">
-				{isRegister ? 'Bergabung dengan komunitas kami' : 'Masuk ke akun KomunitasKu kamu'}
+				{isRegister ? 'Bergabung dengan komunitas kami' : 'Masuk ke akun GotongHub kamu'}
 			</p>
 
 			{#if error}
